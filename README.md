@@ -3,7 +3,7 @@
 ### These days
 Interested in hackathons and skateboarding 🛹.
 
-- 2026.11. [NASA Space Apps Seoul](https://www.spaceappschallenge.org/2026/find-a-team/sagan-inspire-me/) - Areographic, Results pending
+- 2026.11. [NASA Space Apps Seoul](https://www.spaceappschallenge.org/2026/find-a-team/sagan-inspire-me/) - Areographic, Tech Innovator Recognition
 - 2026.10. [Daytona HackSprint Seoul](https://github.com/currenjin/2026-10-daytona-hack-sprint) - Golden Sea, 🥇 1st Place
 - 2026.10. [Vibe Coders Jam Session](https://github.com/currenjin/2026-base44-vibecoders-hackathon) - Prelook, 🥇 1st Place
 - 2026.10. [Google DeepMind AI Hackathon](https://github.com/currenjin/2026-google-deepmind-ai-hackathon) - Spec Gap Replay, Participant
